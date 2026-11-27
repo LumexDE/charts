@@ -81,3 +81,4 @@ fabric.properties
 # Chart dependencies
 **/charts/*.tgz
 
+/.helm-local/
