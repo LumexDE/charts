@@ -3,6 +3,21 @@ entries:
   laravel:
   - apiVersion: v2
     appVersion: 1.16.0
+    created: "2026-11-27T18:19:59.801732045Z"
+    dependencies:
+    - condition: valkey.enabled
+      name: valkey
+      repository: https://valkey-io.github.io/valkey-helm
+      version: 0.9.0
+    description: A Helm chart for Kubernetes
+    digest: 8e984e0577ec64a6a82233dcc5a1b5db7faf350c3e9c93c89ebd99ca6dbbb00a
+    name: laravel
+    type: application
+    urls:
+    - https://github.com/LumexDE/charts/releases/download/laravel-0.3.3/laravel-0.3.3.tgz
+    version: 0.3.3
+  - apiVersion: v2
+    appVersion: 1.16.0
     created: "2026-11-27T18:06:54.287774841Z"
     dependencies:
     - condition: valkey.enabled
@@ -266,4 +281,4 @@ entries:
     urls:
     - https://github.com/Thiritin/laravel-helm-deployment/releases/download/laravel-0.1.0/laravel-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-27T18:06:54.287890583Z"
+generated: "2026-11-27T18:19:59.801844335Z"
