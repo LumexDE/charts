@@ -58,7 +58,7 @@ spec:
           volumeMounts:
             - mountPath: /app/storage/app
               name: local-storage
-          command: ["/bin/sh", "-c", "{{ join " && " .Values.app.command }}"]
+          command: ["/bin/sh", "-c", {{ join " && " .Values.app.command | quote }}]
         - name: caddy
           image: caddy:2.6
           livenessProbe:
